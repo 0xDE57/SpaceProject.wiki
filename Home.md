@@ -151,7 +151,7 @@ Given the above, sound files will be expected as:
 
 
 
-PHYSICS CONSTRAINTS
+Physics Constrains
 ---
 * Box2D uses MKS (meters, kilograms, and seconds) units, and radians for angles.
 * Body Size Limit: Keep moving objects roughly between 0.1 and 10 meters.
