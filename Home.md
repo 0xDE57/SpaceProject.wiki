@@ -49,8 +49,8 @@ https://libgdx.com/wiki/
 
 The engine architecture is designed around an Entity Component System. Generally:
 * Entities are composed of Components.
-* Systems operate on components.
-* Systems are managed by the engine.
+* Systems operate on Components.
+* Systems are managed by the Engine.
 
 Most of the game logic and rendering happens in systems. For simplicity and consistency, components are pure data. No implementation. This may change in future.
 
@@ -151,7 +151,7 @@ Given the above, sound files will be expected as:
 
 
 
-Physics Constrains
+Physics Constraints
 ---
 * Box2D uses MKS (meters, kilograms, and seconds) units, and radians for angles.
 * Body Size Limit: Keep moving objects roughly between 0.1 and 10 meters.
