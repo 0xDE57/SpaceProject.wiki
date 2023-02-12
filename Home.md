@@ -178,6 +178,8 @@ NOTE: Entities should not be removed mid-frame until all systems have finished p
 
 To remove an entity we simply add to the entity a new @RemoveComponent and entities with this component are removed at the end of the frame as the @RemovalSystem should always be the very last system fired.
 
+`entity.add(new RemoveComponent());`
+
 If a system is paranoid about execution priority and weather an entity is dead or alive, that system can check for the existence of the @RemoveComponent. (I haven't needed to yet in practice)
 
 NOTE: The @RemovalSystem also handles memory management in that it will check the entity for data such as textures or b2D bodies and passes them off to the @ResourceDisposer to be auto-disposed. (this is likely a place to look during optimization, eg: things like bullets should be pooled)
