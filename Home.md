@@ -159,8 +159,8 @@ Physics Constraints
 * Body Size Limit: Keep moving objects roughly between 0.1 and 10 meters.
 * Movement limit: = 2 * units per physics step.
     * (eg step of 60: 60 * 2 = 120,  max velocity = 120km/s)
-    * For the [hyperdrive] feature I need to bypass this incredibly slow limit,
-      so the box2D physics body is disabled via  which means no collisions but that works in favor of gameplay.
+    * For the [hyperdrive] feature I need to bypass this slow (relative to the size of space) limit,
+      so the box2D physics body is disabled via `Body.setActive(false);`
 * The fixed physics step keeps calculations frame-rate independent. (turning vsync off won't make your ship fly faster)
 * Large world space coordinates will introduce inaccuracy, courtesy of floating point arithmetic rounding: epsilon.
     Floating point errors in deep space caused by large world coordinates and small frame times is affecting movement physics.
