@@ -189,7 +189,7 @@ NOTE: The @RemovalSystem also handles memory management in that it will check th
 
 Size of Universe & Scale
 ---
-The scale of the universe is currently somewhat arbitrary as I have adjusting to the above constraints as I implement these systems.
+The scale of the universe is currently somewhat arbitrary as I have adjusting to the box2D velocity constraints as I implement these systems.
 Min/maxing the physics engine: render scale and physics bodies as small as possible to maximize the velocity limit per step.
 The gameplay is mainly driven by the spaceship flight, destructible asteroids, and combat. Navigating space
 and the control of the ship should feel intuitive and responsive in respect to the universe.
