@@ -207,13 +207,10 @@ Screen Transition + Dynamic System Loading & Unloading
 One of the trickier parts of the engine....
 
 > I knew transitioning between space and planets would be a little tricky, memory and design wise. So after lots of researching design patterns, I knew an ECS would probably be the best tool. 
-> I make heavy use of the flexibility provided by the ability to add or remove components during run time. This means entities can change their behavior on the fly. This allows for dynamic behaviors that are completely decoupled from the entity itself.
-> I originally wrote my own basic ECS implementation, but didn't want to spend time optimizing cache. So I migrated to Ashley for simplicity, but I would consider migrating to artemis if performance becomes an issue. (and I still need to pool the bullets...but first i'll build some better diagnostics tools and profile...)
-> Similar to dynamic components, I also make heavy use of the ability to load and unload systems on the fly. This allows me to not only change the behaviors of entities at run-time, but I can dynamically change the behavior of the game itself by loading and unloading systems.
-> Ultimately this allows me to transition between space and planets smoothly, with very little load times. It's not "seamless" per say, I hide the rendering system swap behind some animations. It's fairly smooth.
-> I do have to be careful with managing memory such as textures when a new context is loaded and the old one is unloaded. I also needed it to be easily configurable as I add new systems. So I built a manager to deal with all that complexity for me.
-> Maybe it's a little over-engineered, asking for memory troubles. But it works well enough so far...
 
+ECS gives the flexibility to add or remove components during run time. This means entities can change their behavior on the fly and allows for dynamic behaviors that are completely decoupled from the entity itself.
+
+Systems can also be loaded and unloaded on the fly. This control dynamically change the behavior of the game logic itself at runtime by loading and unloading systems. This is used to transition between space and planets. It's not "seamless", the rendering system swap is hidden behind a whiteout animation. 
 
 Player first presses transition action to land or take off:
 ```
