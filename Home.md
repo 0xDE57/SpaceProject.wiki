@@ -35,9 +35,6 @@ MILESTONES:
 *  [ ] basic sfx
 *  [ ] better asteroid destruction using voronoi
 
- todo: look through commits and put these in chronological order + dates?
-
-
 
 Engine Architecture
 ---
@@ -52,11 +49,16 @@ The engine architecture is designed around an Entity Component System. Generally
 * Systems operate on Components.
 * Systems are managed by the Engine.
 
-Most of the game logic and rendering happens in systems. For simplicity and consistency, components are pure data. No implementation. This may change in future.
+Most of the game logic and rendering happens in systems. For simplicity and consistency, components are pure data. No implementation.
 
-To get started with ECS:
+To get started with the Ashley ECS framework:
 https://github.com/libgdx/ashley/wiki/Framework-overview
 
+To get started with the Box2D Physics engine:
+https://box2d.org/documentation/
+
+To get started with VisUI scene2D UI:
+https://github.com/kotcrab/vis-ui
 
 
 Project Structure
