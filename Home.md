@@ -70,8 +70,9 @@ ECS layout: [...\SpaceProject\core\src\com\spaceproject\]
     \utility
         Mappers: Component Mapper Boilerplate
         ECSUtil: Some tools for managing and debugging entities
+        SystemLoader: load and unload systems based on SystemsConfig
 ```
-Systems are dynamically loaded and unloaded per context, as defined by @SystemsConfig:
+Systems are dynamically loaded and unloaded per context by the SystemLoader, as defined by SystemsConfig:
 ```
     Space and World can have different systems.
         eg: don't need an orbit system when on a planet.
