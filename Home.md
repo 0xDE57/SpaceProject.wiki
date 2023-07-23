@@ -41,15 +41,15 @@ Engine Architecture
 This game is written in Java, GLSL for shaders, and built on top of libGDX.
 libGDX is a cross-platform Java game development framework based on OpenGL (ES) that works on Windows, Linux, macOS, Android, your browser and iOS.
 
-To get started with libGDX:
-https://libgdx.com/wiki/
-
 The engine architecture is designed around an Entity Component System. Generally:
 * Entities are composed of Components.
 * Systems operate on Components.
 * Systems are managed by the Engine.
 
 Most of the game logic and rendering happens in systems. For simplicity and consistency, components are pure data. No implementation.
+
+To get started with libGDX:
+https://libgdx.com/wiki/
 
 To get started with the Ashley ECS framework:
 https://github.com/libgdx/ashley/wiki/Framework-overview
