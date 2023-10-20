@@ -148,11 +148,6 @@ https://libgdx.com/wiki/audio/sound-effects
 * Latency on android: is not great and the default implementation is not recommended for latency sensitive apps like rhythm games.
 https://libgdx.com/wiki/audio/audio#audio-on-android
 
-Given the above, sound files will be expected as:
-    16-bit WAV -> MONO
-    Roughly -3 to -6 db track rendering?
-
-
 
 Physics Constraints
 ---
