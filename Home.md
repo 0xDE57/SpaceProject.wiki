@@ -33,7 +33,7 @@ MILESTONES:
 *  [x] basic asteroid destruction using Delaunay triangulation
 *  [x] simple shader for star textures
 *  [ ] basic sfx
-*  [ ] lazers!!!
+*  [x] lazers!!!
 *  [ ] better asteroid destruction using voronoi
 
 
