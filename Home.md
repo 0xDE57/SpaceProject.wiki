@@ -259,7 +259,9 @@ Noise Generation
 Noise is heavy to generate at runtime so it's done in background threads.
 
 NOTE: we cannot generate textures in another thread due to glContext...
+
 https://libgdx.com/wiki/app/threading
+
 https://www.opengl.org/wiki/OpenGL_and_multithreading
 
 We can however, generate noise data for the textures on a separate thread, and then pass the data to the rendering thread. And we do that via a Threadpool. Once generated, it's picked up by @SpaceLoadingSystem who then creates a texture from the noise data. You can specify how many simultaneous threads you would like to allow in @EngineConfig.
