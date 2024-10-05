@@ -61,6 +61,8 @@ https://box2d.org/documentation/
 To get started with VisUI scene2D UI:
 https://github.com/kotcrab/vis-ui
 
+To get started with TuningFork audio:
+https://github.com/Hangman/TuningFork/wiki
 
 Project Structure
 ---
@@ -132,22 +134,8 @@ Data Directory [...\SpaceProject\assets]
 
 Sound & Music
 ---
-The current upper limit for decoded audio is 1 MB.
-https://libgdx.com/wiki/audio/sound-effects
-* Supported Formats: MP3, OGG and WAV
-    - WAV files are quite large compared to other formats
-        - WAV files must have 16 bits per sample
-    - OGG files don’t work on RoboVM (iOS) nor with Safari (GWT)
-    - MP3 files have issues with seamless looping.
-* Continuous / Looping sound 'sound.loop()'
-    - raw sound file must have no gaps
-    - start and end of wave should line up to prevent clipping
-* Pitch: range = [0.5f - 2.0f] -> half to double frequency. Or +/- 1 octave from sample frequency:
-    lower octave = [0.5 - 1.0] (eg: 440Hz * 0.5 = 220Hz)
-    upper octave = [1.0 - 2.0] (eg: 440Hz * 2.0 = 880Hz)
-* Panning: sound must be MONO
-* Latency on android: is not great and the default implementation is not recommended for latency sensitive apps like rhythm games.
-https://libgdx.com/wiki/audio/audio#audio-on-android
+In order to unlock more OpenAL audio features, TuningFork is utilized in favor of native libGDX audio. 
+todo: hook up 2D spacial audio (left vs right panning relative to world position)
 
 
 Physics Constraints
