@@ -35,7 +35,7 @@ MILESTONES:
 *  [ ] basic sfx
 *  [x] lazers!!!
 *  [ ] better asteroid destruction using voronoi
-
+*  [ ] migrate Box2D v2 -> v3
 
 Engine Architecture
 ---
@@ -79,8 +79,6 @@ Systems are dynamically loaded and unloaded per context by the SystemLoader, as 
 ```
     Space and World can have different systems.
         eg: don't need an orbit system when on a planet.
-    Mobile and Desktop can have different systems.
-        eg: don't need to render touch control on desktop
 ```
 Data Directory [...\SpaceProject\assets]
 ```
@@ -94,8 +92,6 @@ Data Directory [...\SpaceProject\assets]
             haltOnGamePause: if true, system stops processing when game is paused.
             loadInSpace: if true, system will be loaded when player is in space.
             loadInWorld: if true, system will be loaded when player is on a planet.
-            loadOnDesktop: if true, will be loaded on desktop platform.
-            loadOnMobile: if true, will be loaded on iOS or Android platform.
         EngineConfig: define physics and rendering constants
         KeyConfig: define input keycodes
         EntityConfig: define generation parameters for entities
@@ -264,3 +260,12 @@ AI
 Currently primitive placeholder systems to flesh out ideas.
 They can't aim properly, need to predict where player will be. Lead target.
 And much more....problems for later.
+
+
+Debugging Tools
+-
+* VisualVM
+* async-profiler
+* nvtop
+* radeontop
+* RenderDoc
