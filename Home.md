@@ -269,3 +269,6 @@ Debugging Tools
 * nvtop
 * radeontop
 * RenderDoc
+
+JVM considerations:
+https://gist.github.com/djspiewak/464c11307cabc80171c90397d4ec34ef
