@@ -32,14 +32,15 @@ MILESTONES:
 *  [x] custom shape renderer to draw filled polygons for asteroids
 *  [x] basic asteroid destruction using Delaunay triangulation
 *  [x] simple shader for star textures
-*  [ ] basic sfx
+*  [ ] basic sfx (in progress)
 *  [x] lazers!!!
 *  [ ] better asteroid destruction using voronoi
 *  [ ] migrate Box2D v2 -> v3
+*  [ ] music
 
 Engine Architecture
 ---
-This game is written in Java, GLSL for shaders, and built on top of libGDX.
+This game is written in Java, GLSL for shaders, and built on top of libGDX (lwjgl).
 libGDX is a cross-platform Java game development framework based on OpenGL (ES) that works on Windows, Linux, macOS, Android, your browser and iOS.
 
 The engine architecture is designed around an Entity Component System. Generally:
