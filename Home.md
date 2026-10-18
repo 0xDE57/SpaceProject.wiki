@@ -164,9 +164,9 @@ To remove an entity we simply add to the entity a new @RemoveComponent and entit
 
 `entity.add(new RemoveComponent());`
 
-If a system is paranoid about execution priority and weather an entity is dead or alive, that system can check for the existence of the @RemoveComponent. (I haven't needed to yet in practice)
+If a system is paranoid about execution priority and weather an entity is dead or alive, that system can check for the existence of the @RemoveComponent. `Mappers.remove.get(entity)`
 
-NOTE: The @RemovalSystem also handles memory management in that it will check the entity for data such as textures or b2D bodies and passes them off to the @ResourceDisposer to be auto-disposed. (this is likely a place to look during optimization, eg: things like bullets should be pooled)
+NOTE: The @RemovalSystem also handles memory management in that it will check the entity for data such as textures or b2D bodies and passes them off to the @ResourceDisposer to be auto-disposed. (this is likely a place to look during optimization, eg: things that could be pooled)
 
 
 Size of Universe & Scale
